@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para Isabella Rodriguez 🌻</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="center" id="inicio">
+    <h1>OPRIME EL BOTÓN, ISABELLA RODRIGUEZ 🌻</h1>
+    <button class="btn" id="btnMostrarGirasol">Oprimir</button>
+  </div>
+  <div class="center hidden" id="girasolContainer">
+    <!-- SVG Girasol Neon/Holográfico -->
+    <svg id="girasol" class="holo" width="220" height="220" viewBox="0 0 220 220">
+  <defs>
+    <linearGradient id="petalNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbe6" />
+      <stop offset="50%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#ffb300" />
+    </linearGradient>
+    <linearGradient id="centerNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff" />
+      <stop offset="100%" stop-color="#ffb300" />
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g id="petalos" filter="url(#glow)">
+    <!-- 12 pétalos, se animan con JS -->
+  </g>
+  <!-- Centro -->
+  <circle id="centro" cx="110" cy="110" r="38" fill="none" stroke="url(#centerNeon)" stroke-width="4" filter="url(#glow)" opacity="0"/>
+  <!-- Núcleo -->
+  <circle id="nucleo" cx="110" cy="110" r="18" fill="none" stroke="url(#centerNeon)" stroke-width="3" filter="url(#glow)" opacity="0"/>
+</svg>
+    <button class="btn hidden" id="btnSiguiente">Siguiente</button>
+  </div>
+  <div class="center hidden" id="corazonContainer">
+    <!-- SVG Corazón Neon/Holográfico -->
+    <svg id="corazon" class="holo" width="180" height="180" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="corazonNeon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff" />
+      <stop offset="50%" stop-color="#ff4d6d" />
+      <stop offset="100%" stop-color="#ff003c" />
+    </linearGradient>
+    <filter id="corazonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path id="corazonPath"
+    d="M90,150
+       C 30,110 30,50 90,60
+       C 150,50 150,110 90,150 Z"
+    fill="none"
+    stroke="url(#corazonNeon)"
+    stroke-width="7"
+    filter="url(#corazonGlow)"
+    opacity="0"/>
+</svg>
+    <h1 id="mensajeFinal" style="margin-top: 1.5rem; opacity:0; text-shadow: 0 0 20px #ff003c, 0 0 40px #fff;">Eres una gran bailarina</h1>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
